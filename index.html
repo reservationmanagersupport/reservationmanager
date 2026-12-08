@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservation Manager - Google Sheets Add-on</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #202124;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 860px;
+      margin: 40px auto;
+      background: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+    }
+    header {
+      border-bottom: 1px solid #e0e0e0;
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      margin: 0 0 12px 0;
+      font-size: 2rem;
+      color: #1a73e8;
+    }
+    .short-desc {
+      font-size: 1.15rem;
+      color: #5f6368;
+      margin: 0;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin-top: 36px;
+      margin-bottom: 16px;
+      color: #202124;
+      border-left: 4px solid #1a73e8;
+      padding-left: 12px;
+    }
+    .feature-card {
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid #f1f3f4;
+    }
+    .feature-card:last-child {
+      border-bottom: none;
+    }
+    .feature-card p {
+      margin: 6px 0 14px 0;
+    }
+    .screenshot {
+      width: 100%;
+      max-height: 480px;
+      object-fit: contain;
+      border: 1px solid #dadce0;
+      border-radius: 8px;
+      background-color: #f1f3f4;
+      display: block;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #e0e0e0;
+      font-size: 0.9rem;
+      color: #5f6368;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a {
+      color: #1a73e8;
+      text-decoration: none;
+      margin-right: 16px;
+    }
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Reservation Manager</h1>
+      <p class="short-desc">Manage booking slots, Google Forms sync, check-ins, and automated reminder emails directly in Google Sheets.</p>
+    </header>
+
+    <section>
+      <h2>Overview</h2>
+      <p>Reservation Manager is an all-in-one booking management add-on for Google Sheets, designed for farms, salons, workshops, and experience-based businesses.</p>
+    </section>
+
+    <section>
+      <h2>Key Features</h2>
+
+      <div class="feature-card">
+        <h3>Time Slot &amp; Capacity Management</h3>
+        <p>Create slots with custom dates, times, and capacities. Automatically updates slot status (Open, Full, Closed) based on bookings and cutoff days.</p>
+        <img src="./Timeslots.png" alt="Time Slot and Capacity Management" class="screenshot">
+      </div>
+
+      <div class="feature-card">
+        <h3>Google Forms Auto-Generation &amp; Sync</h3>
+        <p>Automatically creates and updates a New Booking Form and a Cancellation Form synced with your active time slots.</p>
+        <img src="./Form.png" alt="Google Forms Auto-Generation and Sync" class="screenshot">
+      </div>
+
+      <div class="feature-card">
+        <h3>Automated Emails &amp; Day-Before Reminders</h3>
+        <p>Sends confirmation, cancellation, and slot-cancellation emails, plus scheduled daily reminders to tomorrow's guests.</p>
+        <img src="./Email.png" alt="Automated Emails and Day-Before Reminders" class="screenshot">
+      </div>
+
+      <div class="feature-card">
+        <h3>Today's Check-in Management</h3>
+        <p>Filter today's reservations and toggle check-in status with one click.</p>
+        <img src="./Booking.png" alt="Today's Check-in Management" class="screenshot">
+      </div>
+
+      <div class="feature-card">
+        <h3>Settings &amp; Bilingual Support (English &amp; Japanese)</h3>
+        <p>Switch both the admin panel and customer-facing forms/emails between English and Japanese, and configure add-on preferences easily.</p>
+        <img src="./setting.png" alt="Settings and Bilingual Support" class="screenshot">
+      </div>
+    </section>
+
+    <section>
+      <h2>Support &amp; Contact</h2>
+      <p>Operator: [Tech]<br>
+      Email: <a href="mailto:reservation.manager.support@gmail.com">reservation.manager.support@gmail.com</a></p>
+    </section>
+
+    <footer>
+      <div>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </div>
+      <div>&copy; 2026 Reservation Manager</div>
+    </footer>
+  </div>
+</body>
+</html>
