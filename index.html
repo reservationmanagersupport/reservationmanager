@@ -26,8 +26,19 @@
       padding-bottom: 24px;
       margin-bottom: 32px;
     }
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .app-icon {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
     h1 {
-      margin: 0 0 12px 0;
+      margin: 0;
       font-size: 2rem;
       color: #1a73e8;
     }
@@ -88,7 +99,10 @@
 <body>
   <div class="container">
     <header>
-      <h1>Reservation Manager</h1>
+      <div class="title-row">
+        <img src="./icon-svg%20-%202026-12-08T220126.448.svg" alt="Reservation Manager Icon" class="app-icon">
+        <h1>Reservation Manager</h1>
+      </div>
       <p class="short-desc">Manage booking slots, Google Forms sync, check-ins, and automated reminder emails directly in Google Sheets.</p>
     </header>
 
