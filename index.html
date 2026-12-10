@@ -4,8 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="-c6O6XczB38n9fYl4Z5KFFSU2LwdJq8b4wwj_nvOICg" />
+  <meta name="description" content="Reservation Manager is a Google Sheets add-on designed to help businesses manage appointment slots, sync Google Forms, track guest check-ins, and send automated confirmation and reminder emails.">
   <meta property="og:site_name" content="Reservation Manager">
   <meta property="og:title" content="Reservation Manager">
+  <meta property="og:description" content="A Google Sheets add-on for managing customer reservations, time slots, Google Forms synchronization, and automated booking notification emails.">
   <title>Reservation Manager</title>
   <style>
     body {
@@ -48,7 +50,7 @@
     }
     .short-desc {
       font-size: 1.15rem;
-      color: #5f6368;
+      color: #3c4043;
       margin: 0;
     }
     h2 {
@@ -58,6 +60,12 @@
       color: #202124;
       border-left: 4px solid #1a73e8;
       padding-left: 12px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
     }
     .feature-card {
       margin-bottom: 28px;
@@ -107,12 +115,30 @@
         <img src="./icon-svg%20-%202026-12-08T220126.448.svg" alt="Reservation Manager Icon" class="app-icon">
         <h1>Reservation Manager</h1>
       </div>
-      <p class="short-desc">Manage booking slots, Google Forms sync, check-ins, and automated reminder emails directly in Google Sheets.</p>
+      <p class="short-desc"><strong>Reservation Manager</strong> is a Google Sheets add-on built to help small businesses manage customer bookings, synchronize Google Forms with available time slots, track daily check-ins, and send automated confirmation and reminder emails.</p>
     </header>
 
     <section>
-      <h2>Overview</h2>
-      <p>Reservation Manager is an all-in-one booking management add-on for Google Sheets, designed for farms, salons, workshops, and experience-based businesses.</p>
+      <h2>Purpose of the Application</h2>
+      <p>The primary purpose of <strong>Reservation Manager</strong> is to provide farms, salons, workshops, clinics, and experience-based businesses with a simple, all-in-one reservation management system directly inside Google Sheets.</p>
+      <p>Instead of manually tracking bookings across separate spreadsheets, forms, and email threads, business owners install Reservation Manager into their spreadsheet to:</p>
+      <ul>
+        <li>Publish available appointment and event time slots with automatic capacity tracking.</li>
+        <li>Keep customer-facing Google Forms automatically updated as slots fill up or close.</li>
+        <li>Send timely booking confirmations, cancellation notices, and day-before reminders to guests.</li>
+        <li>Manage daily guest arrivals and check-in statuses from a single management panel.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How Reservation Manager Uses Google APIs</h2>
+      <p>Reservation Manager requests access to Google services strictly to deliver its reservation management functionality inside the user's spreadsheet:</p>
+      <ul>
+        <li><strong>Google Sheets:</strong> Creates and updates reservation management tabs (Time Slots, Bookings, Templates, Settings) inside the active spreadsheet where the user runs the add-on.</li>
+        <li><strong>Google Forms:</strong> Creates and synchronizes the business's New Booking Form and Cancellation Form so available time slots stay accurate for customers.</li>
+        <li><strong>Gmail / Mail Service:</strong> Sends booking confirmation emails, cancellation notices, canceled-slot alerts, and scheduled day-before reminders to customers who submit reservations.</li>
+      </ul>
+      <p>All reservation and customer records stay inside the user's own Google Spreadsheet. Reservation Manager does not sell user data, use Google APIs for AI model training or media generation, or share data with unauthorized third parties, in compliance with the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>.</p>
     </section>
 
     <section>
