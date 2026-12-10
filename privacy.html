@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8">https://github.com/reservationmanagersupport/reservationmanager/blob/main/privacy.html
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Reservation Manager, explaining how Google user data, spreadsheet records, Google Forms submissions, and email notifications are collected, used, stored, and protected.">
   <title>Privacy Policy - Reservation Manager</title>
   <style>
     body {
@@ -11,10 +12,10 @@
       background-color: #f8f9fa;
       margin: 0;
       padding: 0;
-      line-height: 1.7;
+      line-height: 1.75;
     }
     .container {
-      max-width: 820px;
+      max-width: 860px;
       margin: 40px auto;
       background: #ffffff;
       padding: 40px;
@@ -22,30 +23,33 @@
       box-shadow: 0 2px 10px rgba(0,0,0,0.06);
     }
     h1 {
-      font-size: 1.8rem;
+      font-size: 1.85rem;
       border-bottom: 1px solid #e0e0e0;
       padding-bottom: 16px;
       margin-top: 0;
-    }
-    h2 {
-      font-size: 1.2rem;
-      margin-top: 28px;
-      margin-bottom: 10px;
       color: #202124;
     }
+    h2 {
+      font-size: 1.25rem;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: #1a73e8;
+      border-left: 4px solid #1a73e8;
+      padding-left: 10px;
+    }
     ul {
-      padding-left: 20px;
+      padding-left: 22px;
     }
     li {
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
     .effective-date {
-      margin-top: 32px;
+      margin-top: 36px;
       color: #5f6368;
       font-size: 0.95rem;
     }
     .nav-back {
-      margin-top: 32px;
+      margin-top: 28px;
       padding-top: 20px;
       border-top: 1px solid #e0e0e0;
     }
@@ -61,38 +65,59 @@
 <body>
   <div class="container">
     <h1>Privacy Policy</h1>
-    <p><strong>Reservation Manager</strong> ("the Add-on") respects your privacy and is committed to protecting personal information and Google user data processed through the Add-on.</p>
+    <p>This Privacy Policy describes how <strong>Reservation Manager</strong> ("the Add-on", "we", "our", or "us") collects, uses, stores, protects, and handles information when you install or use the Reservation Manager Google Sheets add-on and visit our website (<code>https://reservationmanagersupport.github.io/reservationmanager/</code>).</p>
 
-    <h2>1. Information We Collect and Process</h2>
+    <h2>1. Data We Access and Collect</h2>
+    <p>Reservation Manager only accesses and processes data necessary to operate its reservation management features within your Google Spreadsheet:</p>
     <ul>
-      <li><strong>Add-on User Account Information:</strong> When you use the Add-on, we access your Google Account email address to verify your subscription plan status (Free Trial or Paid Pass) and display your account status inside the panel.</li>
-      <li><strong>Reservation &amp; Customer Data:</strong> Through your own Google Sheets and Google Forms, the Add-on reads, creates, and updates time slot details, booking records, customer names, email addresses, phone numbers, guest counts (adults, children, infants), check-in statuses, notes, settings, and email templates.</li>
-      <li><strong>Form Submission &amp; Trigger Data:</strong> When users submit linked Google Forms or when scheduled/event triggers run, the Add-on processes submission fields (such as booking selections, guest details, and cancellation requests) to update your spreadsheet and send requested notifications.</li>
+      <li><strong>Google Account Email Address:</strong> Accessed via Google account authorization to identify the active user account and check whether the user has an active Paid Pass or is using the Free Trial.</li>
+      <li><strong>Spreadsheet &amp; Reservation Data:</strong> Within your Google Spreadsheet, the Add-on creates, reads, and updates reservation management data including time slots (dates, times, capacity, status, notes), booking records (booking IDs, slot IDs, guest names, email addresses, phone numbers, counts of adults, children, and infants, booking status, check-in status, mail/reminder delivery status, and notes), email templates, and configuration settings.</li>
+      <li><strong>Google Forms &amp; Submission Data:</strong> When you create or sync booking and cancellation forms, or when respondents submit those forms, the Add-on updates slot choices and processes submitted fields (such as selected time slot, guest name, email address, phone number, guest counts, booking ID, cancellation reason, and notes).</li>
+      <li><strong>Trigger &amp; Execution Metadata:</strong> Used to run form-submission handlers and scheduled daily reminder checks at the configured hour in your spreadsheet's time zone.</li>
     </ul>
 
     <h2>2. How We Use Information</h2>
+    <p>We use accessed and processed information exclusively for the following purposes:</p>
     <ul>
-      <li>To create and maintain reservation sheets, time slots, and booking records inside your Google Spreadsheet.</li>
-      <li>To generate, synchronize, and process responses for your New Booking Form and Cancellation Form.</li>
-      <li>To send booking confirmation emails, cancellation notices, canceled-slot alerts, and scheduled day-before reminder emails on behalf of the spreadsheet owner.</li>
-      <li>To verify whether the active user account holds an active Paid Pass or is using the Free Trial.</li>
+      <li><strong>Reservation &amp; Slot Management:</strong> Creating and maintaining time slots, calculating remaining capacity, enforcing booking cutoff days, updating booking and check-in statuses, and logging form responses in your spreadsheet.</li>
+      <li><strong>Google Forms Synchronization:</strong> Generating and updating New Booking Forms and Cancellation Forms so available slots reflect current capacity and cutoff rules.</li>
+      <li><strong>Automated &amp; Manual Email Notifications:</strong> Sending booking confirmation emails, cancellation confirmations, canceled-slot notifications, and scheduled day-before reminder emails to customers using templates configured in the Add-on.</li>
+      <li><strong>License &amp; Plan Verification:</strong> Checking subscription status (Free Trial vs. Paid Pass) so the Add-on can display accurate plan status and enforce plan limits.</li>
     </ul>
 
-    <h2>3. Data Storage, Retention, and External Transmission</h2>
+    <h2>3. Google OAuth Scopes &amp; Justification</h2>
     <ul>
-      <li><strong>Stored in Your Google Workspace:</strong> Reservation records, time slots, templates, settings, and form responses remain in your own Google Spreadsheet and associated Google Forms/Drive. We do not maintain a centralized database of your customers' reservation data.</li>
-      <li><strong>External License Verification:</strong> To check subscription status, only the Add-on user's email address is sent over HTTPS to our license verification endpoint (<code>script.google.com</code>). Customer booking records and reservation details are not transmitted to that verification endpoint.</li>
-      <li><strong>Data Retention &amp; Deletion:</strong> Data inside your Google Spreadsheet and Google Forms remains under your control until you edit or delete it or remove the files. You can also revoke the Add-on's access to your Google Account at any time via your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account permissions</a>.</li>
+      <li><code>spreadsheets</code>: To create and manage reservation sheets (Slots, Bookings, Templates, Settings, and form response sheets) inside the user's active spreadsheet.</li>
+      <li><code>forms</code>: To create, update choices on, and process responses from booking and cancellation Google Forms.</li>
+      <li><code>script.send_mail</code>: To send reservation confirmations, cancellations, slot-cancellation notices, and day-before reminders to customers.</li>
+      <li><code>script.external_request</code>: To verify the active user's subscription status against our license verification endpoint over HTTPS.</li>
+      <li><code>script.scriptapp</code>: To manage form-submit triggers and daily time-driven reminder triggers.</li>
+      <li><code>script.container.ui</code>: To display the Add-on menu and modal Reservation Panel inside Google Sheets.</li>
+      <li><code>userinfo.email</code>: To obtain the current user's email address for subscription verification.</li>
     </ul>
 
-    <h2>4. Data Sharing and Google API Limited Use Compliance</h2>
-    <p>We do not sell, rent, or trade user data or customer booking information to third parties, and we do not use Google API data for advertising, data brokerage, AI model training, or unauthorized purposes (including non-consensual intimate imagery or other prohibited uses).</p>
-    <p>Reservation Manager's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <h2>4. Data Storage, External Transmission, Retention, and Deletion</h2>
+    <ul>
+      <li><strong>Primary Storage in Your Google Account:</strong> All time slots, customer booking records, form responses, settings, and email templates remain stored inside your own Google Spreadsheet and associated Google Forms/Drive. We do not store your customers' reservation records on external servers operated by us.</li>
+      <li><strong>External License Check Transmission:</strong> When verifying subscription status, only the Add-on user's email address is transmitted over HTTPS to our license verification endpoint (<code>script.google.com</code>). Customer booking records, guest contact details, and reservation contents are not sent to that endpoint.</li>
+      <li><strong>Data Retention &amp; Deletion:</strong> Data stored in your Google Spreadsheet and Google Forms stays there until you modify or delete rows/sheets or delete the files. To stop data access and remove permissions, you can revoke Reservation Manager's access at any time in your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account permissions</a> and delete the spreadsheet, forms, and project triggers. You may also contact us to request deletion of any support correspondence or license lookup logs.</li>
+    </ul>
 
-    <h2>5. Security</h2>
-    <p>We rely on Google's infrastructure and HTTPS encryption in transit when communicating with Google APIs and the license verification endpoint. Please ensure your Google Spreadsheet, Google Forms, and sharing permissions are configured appropriately for your organization.</p>
+    <h2>5. Data Sharing, Limited Use, and Prohibited Uses</h2>
+    <ul>
+      <li><strong>No Sale or Advertising:</strong> We never sell, rent, or trade Google user data or customer booking data, and we never use it for targeted advertising or data brokerage.</li>
+      <li><strong>No AI Training or Prohibited Content:</strong> Google API data is not used to train generalized AI/ML models and is never used for illegal activities or prohibited content, including non-consensual intimate imagery (AI NCII).</li>
+      <li><strong>Google API Services User Data Policy:</strong> Reservation Manager's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+    </ul>
 
-    <h2>6. Contact Information</h2>
+    <h2>6. Security</h2>
+    <p>We rely on Google's security infrastructure and encrypted HTTPS connections for API calls and license verification. Because reservation records are stored in your Google Spreadsheet and linked Google Forms, please manage file sharing settings and form access controls carefully.</p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect changes to the Add-on, applicable laws, or Google policies. Updated versions will be posted on this page with a revised effective date.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have questions or requests regarding this Privacy Policy or your data, please contact:</p>
     <p>Developer: Reservation Manager Team<br>
     Email: <a href="mailto:reservation.manager.support@gmail.com">reservation.manager.support@gmail.com</a></p>
 
